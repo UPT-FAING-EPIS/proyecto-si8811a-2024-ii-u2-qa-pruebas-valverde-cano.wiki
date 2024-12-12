@@ -1,12 +1,12 @@
 # Roadmap de TeamWebQaUPT
 
-## Versión Actual: 1.1.16
+## Versión Actual: 1.1.31
 
 ---
 
 ## Estado del Proyecto
 
-El proyecto `TeamWebQaUPT` se encuentra actualmente en la versión 1.1.16, enfocado en estabilizar las pruebas paralelas en diversos navegadores y en implementar nuevas funcionalidades que amplíen la utilidad del paquete en proyectos de pruebas automatizadas. Estamos trabajando activamente en la mejora de la experiencia del usuario y en la integración de herramientas avanzadas como Allure TestOps.
+El proyecto `TeamWebQaUPT` se encuentra actualmente en la versión 1.1.31, enfocado en estabilizar las pruebas paralelas en diversos navegadores y en implementar nuevas funcionalidades que amplíen la utilidad del paquete en proyectos de pruebas automatizadas. Estamos trabajando activamente en la mejora de la experiencia del usuario y en la integración de herramientas avanzadas como Allure TestOps.
 
 ---
 
